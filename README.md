@@ -2,53 +2,85 @@
 
 <h1>김승연 · Backend Developer</h1>
 
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=22&amp;duration=2800&amp;pause=1300&amp;color=3B82F6&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=56&amp;lines=Backend+Developer;Java+%2F+Spring+Boot;Data+%26+Process" alt="Backend Developer · Java / Spring Boot · Data &amp; Process" />
+
 <p><strong>데이터와 업무 흐름을 연결하는 백엔드 개발자</strong></p>
 
-<p>산업경영공학에서 배운 공정과 품질 관리 관점을 바탕으로,<br>현장의 판단 기준을 데이터 구조와 서비스 로직으로 구현합니다.</p>
+<p>
+  산업경영공학에서 배운 공정과 품질 관리 관점을 바탕으로,<br />
+  현장의 판단 기준을 데이터 구조와 서비스 로직으로 구현합니다.
+</p>
 
 </div>
 
-## 기술 스택
+## 🛠 Tech Stack
 
-| 분야 | 프로젝트에서 사용한 기술 |
-| --- | --- |
-| 백엔드 | ![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-334155?style=flat-square) |
-| 데이터베이스 | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| 데이터 분석 | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![KDE](https://img.shields.io/badge/KDE-334155?style=flat-square) ![PCA](https://img.shields.io/badge/PCA-334155?style=flat-square) ![MILP](https://img.shields.io/badge/MILP-334155?style=flat-square) |
-| 프런트엔드 | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
+<div align="center">
 
-## 주요 프로젝트
+<p><strong>Backend &amp; Database</strong></p>
+<img src="https://skillicons.dev/icons?i=java,spring,mysql,gradle&amp;theme=dark" alt="Java, Spring Boot, MySQL, Gradle" />
 
-### [Q-Flow](https://github.com/seungy07/Q-Flow) · 마스크팩 제조공정 모니터링
+<p><strong>Data &amp; Frontend</strong></p>
+<img src="https://skillicons.dev/icons?i=py,sklearn,js,react,vite&amp;theme=dark" alt="Python, scikit-learn, JavaScript, React, Vite" />
 
-**팀장 · 백엔드 공정 흐름 구현** · 2026.09–10 · 팀 4명
+<p><strong>Version Control</strong></p>
+<img src="https://skillicons.dev/icons?i=git,github&amp;theme=dark" alt="Git, GitHub" />
 
-LOT별 생산 진행과 품질 검사를 추적하는 가상 제조공정 시스템입니다.
+</div>
 
-- 공정별 측정값을 활성 규칙과 대조해 정상·주의·심각으로 판정했습니다.
-- 현재 공정의 종료와 다음 공정의 시작을 분리하고, 알람 조치와 검사 상태에 따라 다음 공정을 시작하도록 구현했습니다.
-- 트랜잭션에서 LOT와 공정 실행을 잠근 뒤 상태를 다시 확인해, 같은 공정의 중복 완료 요청을 처리했습니다.
+## 📂 Projects
 
-**기술** Java 17 · Spring Boot · Spring Data JPA · MySQL · React  
-**살펴보기** [저장소 및 프로젝트 README](https://github.com/seungy07/Q-Flow#readme)
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/seungy07/Q-Flow">Q-Flow</a></h3>
+<sub>정규 1 · 팀 4명 · 팀장 / 백엔드 · 2026.09–10</sub>
+<br /><br />
 
-### 강남구 전기차 충전소 최적 입지 선정 · 졸업작품
+<!-- assets/qflow.png를 올린 뒤 아래 주석을 풀어주세요.
+<a href="https://github.com/seungy07/Q-Flow"><img src="assets/qflow.png" width="100%" alt="Q-Flow 공정 모니터링 화면" /></a>
+-->
 
-**공간 데이터 분석 · 수요 모델링** · 팀 4명
+<p>LOT별 생산 진행 상태와 품질 검사 결과를 확인하는 마스크팩 제조공정 모니터링 시스템입니다.</p>
+<p><strong>담당</strong> 측정값 판정, 알람·검사에 따른 공정 전환, 중복 완료 요청 처리</p>
+<p><code>Java</code> <code>Spring Boot</code> <code>JPA</code> <code>MySQL</code> <code>React</code></p>
+<p>📁 <a href="https://github.com/seungy07/Q-Flow#readme">저장소 및 README</a></p>
+</td>
 
-100m 격자 단위로 주간·야간 충전 수요를 분석하고, 예산 제약 안에서 충전소 위치와 설치 대수를 제안한 프로젝트입니다.
+<td width="50%" valign="top">
+<h3>강남구 전기차 충전소 최적 입지 선정</h3>
+<sub>졸업작품 · 팀 4명 · 공간 데이터 분석 / 수요 모델링 · 2026.03–06</sub>
+<br /><br />
 
-**기술** Python · KDE · PCA · MILP · Leaflet · Chart.js  
-**저장소** 공개 예정
+<!-- assets/ev-charging.png를 올린 뒤 아래 주석을 풀어주세요.
+<img src="assets/ev-charging.png" width="100%" alt="강남구 전기차 충전소 최적 입지 선정 지도" />
+-->
 
-<!-- 공개 후 프로젝트 제목에 저장소 링크를 달고, 대표 화면과 담당 구현 사례를 추가하세요. -->
+<p>강남구의 주간·야간 충전 수요를 분석하고, 제한된 예산에서 충전소의 위치와 설치 대수를 제안한 프로젝트입니다.</p>
+<p><strong>담당</strong> 100m 격자 단위의 공간 데이터 전처리와 KDE·PCA 수요 지수 산출</p>
+<p><code>Python</code> <code>KDE</code> <code>PCA</code> <code>MILP</code> <code>Leaflet</code></p>
+<p>📁 저장소 공개 예정</p>
+</td>
+</tr>
 
-### Proof · 근거 기반 취업 지원 플랫폼
+<tr>
+<td width="50%" valign="top">
+<h3>Proof</h3>
+<sub>정규 2 · 팀 5명 · 팀장 · 진행 중</sub>
+<br /><br />
 
-**정규 2 · 팀장** · 팀 5명 · **진행 중**
+<!-- assets/proof.png를 올린 뒤 아래 주석을 풀어주세요.
+<img src="assets/proof.png" width="100%" alt="Proof 공고 요건 분석 Figma 설계 화면" />
+-->
 
-채용공고 요건을 이력서·포트폴리오·GitHub 자료와 대조해, 요건별 근거와 보완점을 확인하는 서비스입니다.
+<p>채용공고 요건을 이력서·포트폴리오·GitHub 자료와 대조해, 요건별 근거와 보완점을 확인하는 취업 지원 플랫폼입니다.</p>
+<p><strong>현재 단계</strong> 사용자·기업 화면 흐름과 데이터 구조 설계</p>
+<p><strong>계획 기술</strong> <code>React</code> <code>Spring Boot</code> <code>FastAPI</code> <code>MySQL</code> <code>벡터 DB</code></p>
+<p>📁 저장소 공개 예정</p>
+</td>
 
-**저장소** 공개 예정
-
-<!-- 공개 후 프로젝트 제목에 저장소 링크를 달고, 확정된 기술과 담당 구현 사례를 추가하세요. -->
+<td width="50%" valign="top">
+<!-- 추후 프로젝트를 추가할 자리 -->
+</td>
+</tr>
+</table>
