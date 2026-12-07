@@ -1,10 +1,10 @@
 <div align="center">
 
-<h1>김승연 · Backend Developer</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,100:2563EB&amp;height=175&amp;section=header&amp;text=Seungyeon%20Kim&amp;fontSize=43&amp;fontColor=FFFFFF&amp;fontAlignY=38" width="100%" alt="Seungyeon Kim" />
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=22&amp;duration=2800&amp;pause=1300&amp;color=3B82F6&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=56&amp;lines=Backend+Developer;Java+%2F+Spring+Boot;Data+%26+Process" alt="Backend Developer · Java / Spring Boot · Data &amp; Process" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=22&amp;duration=2800&amp;pause=1300&amp;color=3B82F6&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=52&amp;lines=Backend+Developer;Java+%2F+Spring+Boot;Data+%26+Process" alt="Backend Developer · Java / Spring Boot · Data &amp; Process" />
 
-<p><strong>데이터와 업무 흐름을 연결하는 백엔드 개발자</strong></p>
+<h3>데이터와 업무 흐름을 연결하는 백엔드 개발자 김승연입니다</h3>
 
 <p>
   산업경영공학에서 배운 공정과 품질 관리 관점을 바탕으로,<br />
@@ -17,70 +17,62 @@
 
 <div align="center">
 
-<p><strong>Backend &amp; Database</strong></p>
-<img src="https://skillicons.dev/icons?i=java,spring,mysql,gradle&amp;theme=dark" alt="Java, Spring Boot, MySQL, Gradle" />
-
-<p><strong>Data &amp; Frontend</strong></p>
-<img src="https://skillicons.dev/icons?i=py,sklearn,js,react,vite&amp;theme=dark" alt="Python, scikit-learn, JavaScript, React, Vite" />
-
-<p><strong>Version Control</strong></p>
-<img src="https://skillicons.dev/icons?i=git,github&amp;theme=dark" alt="Git, GitHub" />
+<img src="https://skillicons.dev/icons?i=java,spring,mysql,py,sklearn,react,js,git,github&amp;perline=9" alt="Java, Spring Boot, MySQL, Python, scikit-learn, React, JavaScript, Git, GitHub" />
 
 </div>
 
+| 분야 | 프로젝트에서 사용한 기술 |
+| :---: | --- |
+| **Backend** | ![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-475569?style=flat-square) |
+| **Database** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **Data Analysis** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) |
+| **Frontend** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
+| **Tools** | ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white) |
+
 ## 📂 Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/seungy07/Q-Flow">Q-Flow</a></h3>
-<sub>정규 1 · 팀 4명 · 팀장 / 백엔드 · 2026.09–10</sub>
-<br /><br />
+### [Q-Flow](https://github.com/seungy07/Q-Flow) · 마스크팩 제조공정 모니터링
 
-<!-- assets/qflow.png를 올린 뒤 아래 주석을 풀어주세요.
-<a href="https://github.com/seungy07/Q-Flow"><img src="assets/qflow.png" width="100%" alt="Q-Flow 공정 모니터링 화면" /></a>
+> LOT별 생산 진행 상태와 품질 검사 결과를 확인하는 가상 제조공정 모니터링 시스템
+
+**기간** 2026.09–10 · **팀 구성** 4명 · **역할** 팀장, 백엔드 공정 흐름 구현  
+**기술** Java 17, Spring Boot, Spring Data JPA, MySQL, React  
+**링크** [저장소 및 README](https://github.com/seungy07/Q-Flow#readme)
+
+- 공정별 활성 규칙을 적용해 측정값을 정상·주의·심각으로 판정했습니다.
+- 현재 공정의 종료와 다음 공정의 시작을 분리하고, 알람과 품질 검사 결과에 따라 공정 전환을 제어했습니다.
+- LOT와 공정 실행 기록을 잠근 뒤 상태를 다시 확인해 중복 완료 요청을 차단했습니다.
+
+<!-- 대표 화면을 올린 뒤 이 주석을 풀어주세요.
+![Q-Flow 공정 모니터링 화면](assets/qflow.png)
 -->
 
-<p>LOT별 생산 진행 상태와 품질 검사 결과를 확인하는 마스크팩 제조공정 모니터링 시스템입니다.</p>
-<p><strong>담당</strong> 측정값 판정, 알람·검사에 따른 공정 전환, 중복 완료 요청 처리</p>
-<p><code>Java</code> <code>Spring Boot</code> <code>JPA</code> <code>MySQL</code> <code>React</code></p>
-<p>📁 <a href="https://github.com/seungy07/Q-Flow#readme">저장소 및 README</a></p>
-</td>
+---
 
-<td width="50%" valign="top">
-<h3>강남구 전기차 충전소 최적 입지 선정</h3>
-<sub>졸업작품 · 팀 4명 · 공간 데이터 분석 / 수요 모델링 · 2026.03–06</sub>
-<br /><br />
+### 강남구 전기차 충전소 최적 입지 선정 · 졸업작품
 
-<!-- assets/ev-charging.png를 올린 뒤 아래 주석을 풀어주세요.
-<img src="assets/ev-charging.png" width="100%" alt="강남구 전기차 충전소 최적 입지 선정 지도" />
+> 주간·야간 충전 수요를 분석해, 제한된 예산에서 충전소 위치와 설치 대수를 제안한 프로젝트
+
+**기간** 2026.03–06 · **팀 구성** 4명 · **역할** 공간 데이터 분석, 수요 모델링  
+**기술** Python, KDE, PCA, MILP, Leaflet, Chart.js  
+**저장소** 공개 예정
+
+100m 격자에 공간 데이터를 정리하고, KDE와 PCA를 적용해 주·야간 상대 수요 지수를 산출했습니다.
+
+<!-- 대표 화면을 올린 뒤 이 주석을 풀어주세요.
+![강남구 전기차 충전소 최적 입지 선정 지도](assets/ev-charging.png)
 -->
 
-<p>강남구의 주간·야간 충전 수요를 분석하고, 제한된 예산에서 충전소의 위치와 설치 대수를 제안한 프로젝트입니다.</p>
-<p><strong>담당</strong> 100m 격자 단위의 공간 데이터 전처리와 KDE·PCA 수요 지수 산출</p>
-<p><code>Python</code> <code>KDE</code> <code>PCA</code> <code>MILP</code> <code>Leaflet</code></p>
-<p>📁 저장소 공개 예정</p>
-</td>
-</tr>
+---
 
-<tr>
-<td width="50%" valign="top">
-<h3>Proof</h3>
-<sub>정규 2 · 팀 5명 · 팀장 · 진행 중</sub>
-<br /><br />
+### Proof · 근거 기반 취업 지원 플랫폼
 
-<!-- assets/proof.png를 올린 뒤 아래 주석을 풀어주세요.
-<img src="assets/proof.png" width="100%" alt="Proof 공고 요건 분석 Figma 설계 화면" />
+> 채용공고의 요건을 이력서·포트폴리오·GitHub 자료와 비교해, 요건별 근거와 보완점을 확인하는 서비스
+
+**구분** 정규 2 · **팀 구성** 5명 · **역할** 팀장 · **진행 중**  
+**계획 기술** React, Spring Boot, FastAPI, MySQL, 벡터 DB  
+**저장소** 공개 예정
+
+<!-- Figma 대표 화면을 올린 뒤 이 주석을 풀어주세요.
+![Proof 공고 요건 분석 화면 — Figma 설계안](assets/proof.png)
 -->
-
-<p>채용공고 요건을 이력서·포트폴리오·GitHub 자료와 대조해, 요건별 근거와 보완점을 확인하는 취업 지원 플랫폼입니다.</p>
-<p><strong>현재 단계</strong> 사용자·기업 화면 흐름과 데이터 구조 설계</p>
-<p><strong>계획 기술</strong> <code>React</code> <code>Spring Boot</code> <code>FastAPI</code> <code>MySQL</code> <code>벡터 DB</code></p>
-<p>📁 저장소 공개 예정</p>
-</td>
-
-<td width="50%" valign="top">
-<!-- 추후 프로젝트를 추가할 자리 -->
-</td>
-</tr>
-</table>
