@@ -15,7 +15,7 @@
 
 
 📂 Projects
-<img src="./assets/chargehae-logo.webp" height="24" alt="" /> 차지해 · 졸업작품
+<img src="./assets/차지해 로고.png" height="24" alt="" /> 차지해 · 졸업작품
 주간·야간 충전 수요를 분석해, 제한된 예산에서 충전소 위치와 설치 대수를 제안한 프로젝트
 
 기간 2026.03.10 ~ 2026.06.10 · 팀 구성 4명 · 역할 공간 데이터 분석, 수요 모델링
@@ -30,7 +30,7 @@
 
 <!-- 이미지를 올린 뒤 아래 이미지 줄을 주석 밖으로 옮기세요.
 ![강남구 전기차 충전소 최적 입지 선정 지도](assets/ev-charging.png)-->
-<img src="./assets/qflow-logo.webp" height="26" alt="" /> Q-Flow · 마스크팩 제조공정 모니터링
+<img src="./assets/Q-flow 로고.png" height="26" alt="" /> Q-Flow · 마스크팩 제조공정 모니터링
 LOT별 생산 진행 상태와 품질 검사 결과를 확인하는 가상 제조공정 모니터링 시스템
 
 기간 2026.09.15 ~ 2026.10.16 · 팀 구성 4명 · 역할 팀장, 백엔드 공정 흐름 구현
@@ -48,7 +48,7 @@ LOT별 생산 진행 상태와 품질 검사 결과를 확인하는 가상 제�
 ![Q-Flow 공정 모니터링 화면](assets/qflow.png)
 -->
 
-<img src="./assets/proof-logo.webp" height="30" alt="" /> Proof · 근거 기반 취업 지원 플랫폼
+<img src="./assets/proof 로고.png" height="30" alt="" /> Proof · 근거 기반 취업 지원 플랫폼
 채용공고 요건을 이력서·포트폴리오·GitHub 자료와 대조해, 요건별 근거와 보완점을 확인하는 서비스
 
 *기간 2026.11.24 ~ 2026.12.28 · 팀 구성 4명 · 역할 팀장, **현재 진행 프로젝트
