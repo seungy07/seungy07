@@ -37,12 +37,12 @@
 
 ## 📂 Projects
 
-### <img src="./assets/차지해 로고.png" height="24" alt="" /> 차지해 · 졸업작품
+### <img src="./assets/차지해 로고.png" height="24" alt="" /> 차지해(https://github.com/seungy07/EVproject) · 졸업작품
 
 > 주간·야간 충전 수요를 분석해, 제한된 예산에서 충전소 위치와 설치 대수를 제안한 프로젝트
 
 **기간** 2026.03.10 ~ 2026.06.10 · **팀 구성** 4명 · **역할** 공간 데이터 분석, 수요 모델링  
-**저장소** 공개 예정
+**저장소** [차지해 README](https://github.com/seungy07/EVproject/blob/main/README.md)
 
 - 인구·전기차·시설 데이터를 100m 격자에 맞춰 전처리했습니다.
 - KDE로 주변 격자의 영향을 반영하고, PCA로 여러 지표를 주·야간 상대 수요 점수로 통합했습니다.
@@ -87,7 +87,7 @@
 > 채용공고 요건을 이력서·포트폴리오·GitHub 자료와 대조해, 요건별 근거와 보완점을 확인하는 서비스
 
 **기간** 2026.11.24 ~ 2026.12.28 · **팀 구성** 4명 · **역할** 팀장 · **상태** 진행 중  
-**저장소** 공개 예정
+**저장소** [Proof README](https://github.com/Tapple67/PROOF_back/blob/main/README.md)
 
 | 구분 | 기술 |
 | --- | --- |
