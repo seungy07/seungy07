@@ -82,7 +82,7 @@
 
 ---
 
-### <img src="./assets/proof 로고.png" height="30" alt="" /> Proof · 근거 기반 취업 지원 플랫폼
+### <img src="./assets/proof 로고.png" height="30" alt="" /> Proof(https://github.com/Tapple67/PROOF_back) · 근거 기반 취업 지원 플랫폼
 
 > 채용공고 요건을 이력서·포트폴리오·GitHub 자료와 대조해, 요건별 근거와 보완점을 확인하는 서비스
 
