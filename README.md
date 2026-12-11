@@ -37,7 +37,7 @@
 
 ## 📂 Projects
 
-### <img src="./assets/차지해 로고.png" height="24" alt="" /> 차지해(https://github.com/seungy07/EVproject) · 졸업작품
+### <img src="./assets/차지해 로고.png" height="24" alt="" /> 차지해 · 졸업작품
 
 > 주간·야간 충전 수요를 분석해, 제한된 예산에서 충전소 위치와 설치 대수를 제안한 프로젝트
 
@@ -57,9 +57,26 @@
 ![강남구 전기차 충전소 최적 입지 선정 지도](assets/ev-charging.png)
 -->
 
+### <img src="./assets/proof 로고.png" height="30" alt="" /> Proof(https://github.com/Tapple67/PROOF_back) · 근거 기반 취업 지원 플랫폼
+
+> 채용공고 요건을 이력서·포트폴리오·GitHub 자료와 대조해, 요건별 근거와 보완점을 확인하는 서비스
+
+**기간** 2026.11.24 ~ 2026.12.28 · **팀 구성** 4명 · **역할** 팀장 · **상태** 진행 중  
+**저장소** [Proof README](https://github.com/Tapple67/PROOF_back/blob/main/README.md)
+
+| 구분 | 기술 |
+| --- | --- |
+| 화면 설계 | `Figma` |
+| 서비스 구현 계획 | `React` `Spring Boot` `FastAPI` |
+| 데이터 저장·검색 계획 | `MySQL` `벡터 DB` `RAG` |
+
+<!-- Figma 화면을 올린 뒤 아래 이미지 줄을 주석 밖으로 옮기세요.
+![Proof 공고 요건 분석 Figma 설계 화면](assets/proof.png)
+-->
+
 ---
 
-### <img src="./assets/Q-flow 로고.png" height="26" alt="" /> [Q-Flow](https://github.com/seungy07/Q-Flow) · 마스크팩 제조공정 모니터링
+### <img src="./assets/Q-flow 로고.png" height="26" alt="" /> [Q-Flow] · 마스크팩 제조공정 모니터링
 
 > LOT별 생산 진행 상태와 품질 검사 결과를 확인하는 가상 제조공정 모니터링 시스템
 
@@ -82,19 +99,4 @@
 
 ---
 
-### <img src="./assets/proof 로고.png" height="30" alt="" /> Proof(https://github.com/Tapple67/PROOF_back) · 근거 기반 취업 지원 플랫폼
 
-> 채용공고 요건을 이력서·포트폴리오·GitHub 자료와 대조해, 요건별 근거와 보완점을 확인하는 서비스
-
-**기간** 2026.11.24 ~ 2026.12.28 · **팀 구성** 4명 · **역할** 팀장 · **상태** 진행 중  
-**저장소** [Proof README](https://github.com/Tapple67/PROOF_back/blob/main/README.md)
-
-| 구분 | 기술 |
-| --- | --- |
-| 화면 설계 | `Figma` |
-| 서비스 구현 계획 | `React` `Spring Boot` `FastAPI` |
-| 데이터 저장·검색 계획 | `MySQL` `벡터 DB` `RAG` |
-
-<!-- Figma 화면을 올린 뒤 아래 이미지 줄을 주석 밖으로 옮기세요.
-![Proof 공고 요건 분석 Figma 설계 화면](assets/proof.png)
--->
