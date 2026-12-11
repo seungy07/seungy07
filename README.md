@@ -57,7 +57,7 @@
 ![강남구 전기차 충전소 최적 입지 선정 지도](assets/ev-charging.png)
 -->
 
-### <img src="./assets/proof 로고.png" height="30" alt="" /> Proof(https://github.com/Tapple67/PROOF_back) · 근거 기반 취업 지원 플랫폼
+### <img src="./assets/proof 로고.png" height="30" alt="" /> Proof · 근거 기반 취업 지원 플랫폼
 
 > 채용공고 요건을 이력서·포트폴리오·GitHub 자료와 대조해, 요건별 근거와 보완점을 확인하는 서비스
 
@@ -76,7 +76,7 @@
 
 ---
 
-### <img src="./assets/Q-flow 로고.png" height="26" alt="" /> [Q-Flow] · 마스크팩 제조공정 모니터링
+### <img src="./assets/Q-flow 로고.png" height="26" alt="" /> Q-Flow · 마스크팩 제조공정 모니터링
 
 > LOT별 생산 진행 상태와 품질 검사 결과를 확인하는 가상 제조공정 모니터링 시스템
 
